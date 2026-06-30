@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chess</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="app">
+  <div class="titleblock">
+    <h1>Chess</h1>
+    <div class="rule"></div>
+    <div class="status" id="status">White to move</div>
+    <div class="player-names" id="playerNames">
+      <span id="nameWhite">White</span> · <span id="nameBlack">Black</span>
+    </div>
+    <div class="captured" id="capturedWhite"></div>
+    <div class="captured" id="capturedBlack"></div>
+    <div class="controls">
+      <button id="resetBtn">New Game</button>
+      <button id="flipBtn">Flip Board</button>
+      <button id="namesBtn">Set Names</button>
+    </div>
+    <div class="sidefoot">Click a piece → legal moves → click highlighted square. Check, mate, stalemate, castling, en passant, promotion. Sound on move & capture.</div>
+  </div>
+
+  <div class="board-shell">
+    <div class="board" id="board"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
